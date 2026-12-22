@@ -1,0 +1,18 @@
+{
+  "name": "Produtivo",
+  "short_name": "Produtivo",
+  "description": "Gerenciador de tarefas com prioridades, status, tags, filtros e busca.",
+  "lang": "pt-BR",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f1ea",
+  "theme_color": "#176b5b",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
